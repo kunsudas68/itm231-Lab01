@@ -41,9 +41,8 @@
 | ลำดับ | ชื่อไฟล์ | เมท็อด | รหัสสถานะ | ประเภท |
 |:-----:|----------|:------:|:---------:|--------|
 | 1     | https://www.youtube.com/     | get   | 200     | 	document   |
-| 2     | 
-https://accounts.youtube.com/RotateCookiesPage?origin=https://www.youtube.com&yt_pid=1    | get    | 200       | document   |
-| 3     |https://www.gstatic.com/youtube/img/branding/favicon/favicon_144x144_v2.png |get | 200       |document |
+| 2     | https://accounts.youtube.com/RotateCookiesPage?origin=https://www.youtube.com&yt_pid=1    | get    | 200       | document   |
+| 3     |https://www.gstatic.com/youtube/img/branding/favicon/favicon_144x144_v2.png  | get | 200       |document  |
 
 <!-- ประเภท: HTML / CSS / รูป / JS · :---: คือจัดกึ่งกลาง ---: ชิดขวา :--- ชิดซ้าย -->
 
@@ -94,7 +93,7 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 
 ### 2.3 ขั้นตอนใหม่ที่ลูกค้าแก้ราคาไม่ได้
 
-1. ลูกค้าเลือกสินค้า5648
+1. ลูกค้าเลือกสินค้า
 2. ระบบตรวจสอบราคาจริง
 3. ระบบคำนวณและยืนยันคำสั่งซื้อ
 
