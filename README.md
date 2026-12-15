@@ -134,15 +134,21 @@ https://www.youtube.com/account_notifications546854
 
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
-- **ลิงก์ Repository:** <https://github.com/[ชื่อผู้ใช้]/itm231-lab01>
-- **จำนวน commit:** ...
+- **ลิงก์ Repository:** <https://github.com/kunsudas68/itm231-Lab01>
+- **จำนวน commit:** 16
 
 ผลจาก `git log --oneline`:
 
-```text
-วางผลลัพธ์ที่นี่
-```
-
+a5a31b2 (HEAD -> main) ioi
+bb03e72 hoh
+6298bec kok
+09868f0 888
+42f1637 555
+5d6da8a 8448
+bbabfd7 lol
+d2a2c1e oaoa
+f75c538 ใหม่จร้า
+05411e9 kihuo
 ตรวจตนเองก่อนส่ง:
 
 - [ ] ตั้ง `user.name` และ `user.email` ตรงกับบัญชี GitHub
