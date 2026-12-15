@@ -175,7 +175,7 @@ https://www.youtube.com/account_notifications546854
 
 ### 5.3 ผลลัพธ์
 
-![หน้า shop.php ที่แสดงผลถูกต้อง](images/p5-shop.png)
+![หน้า shop.php ที่แสดงผลถูกต้อง](php.png)
 
 - [ ] View page source แล้วไม่พบโค้ด PHP
 - [ ] commit และ push shop.php ขึ้น Repository แล้ว
